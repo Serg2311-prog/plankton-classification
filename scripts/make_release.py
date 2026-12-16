@@ -1,7 +1,8 @@
 """Собрать новую публичную папку и ZIP, не трогая уже существующий релиз."""
 
 from __future__ import annotations
-
+import base64
+import json
 import hashlib
 import re
 import shutil
@@ -21,6 +22,7 @@ ROOT_FILES = [
     "requirements-windows-gpu.txt",
     "requirements-notebook.txt",
     ".gitignore",
+    ".gitattributes",
 ]
 COPY_TREES = [
     "src",
@@ -90,20 +92,84 @@ def forbidden_marker(text: str) -> str | None:
 def relative_links(root: Path) -> list[str]:
     problems = []
     text_suffixes = {".md", ".html", ".ipynb", ".txt"}
+
+    def check_links(
+        text: str,
+        path: Path,
+        attachments: dict | None = None,
+    ) -> None:
+        for match in LINK_PATTERN.finditer(text):
+            target = match.group(1) or match.group(2)
+
+            if target.startswith(("http://", "https://", "mailto:", "#")):
+                continue
+
+            if target.startswith("attachment:"):
+                name = target.removeprefix("attachment:")
+                bundle = (attachments or {}).get(name)
+
+                if not isinstance(bundle, dict) or not bundle:
+                    problems.append(
+                        f"missing-attachment:{path.relative_to(root)} -> {target}"
+                    )
+                    continue
+
+                valid = False
+                for mime, payload in bundle.items():
+                    if mime not in {"image/png", "image/jpeg", "image/gif"}:
+                        continue
+
+                    try:
+                        encoded = "".join(payload)
+                        decoded = base64.b64decode(encoded, validate=True)
+
+                        if decoded:
+                            valid = True
+                    except (ValueError, TypeError):
+                        continue
+
+                if not valid:
+                    problems.append(
+                        f"invalid-attachment:{path.relative_to(root)} -> {target}"
+                    )
+                continue
+
+            if target.startswith("/") or (len(target) > 2 and target[1] == ":"):
+                problems.append(
+                    f"absolute-link:{path.relative_to(root)} -> {target}"
+                )
+                continue
+
+            resolved = (path.parent / target).resolve()
+
+            if not resolved.is_file():
+                problems.append(
+                    f"missing-link:{path.relative_to(root)} -> {target}"
+                )
+
     for path in root.rglob("*"):
         if not path.is_file() or path.suffix.lower() not in text_suffixes:
             continue
+
         text = path.read_text(encoding="utf-8", errors="ignore")
-        for match in LINK_PATTERN.finditer(text):
-            target = match.group(1) or match.group(2)
-            if target.startswith(("http://", "https://", "mailto:", "#")):
-                continue
-            if target.startswith("/") or (len(target) > 2 and target[1] == ":"):
-                problems.append(f"absolute-link:{path.relative_to(root)} -> {target}")
-                continue
-            resolved = (path.parent / target).resolve()
-            if not resolved.is_file():
-                problems.append(f"missing-link:{path.relative_to(root)} -> {target}")
+
+        if path.suffix.lower() == ".ipynb":
+            notebook = json.loads(text)
+
+            for cell in notebook["cells"]:
+                check_links(
+                    "".join(cell.get("source", [])),
+                    path,
+                    cell.get("attachments", {}),
+                )
+
+                for output in cell.get("outputs", []):
+                    html = output.get("data", {}).get("text/html", "")
+                    check_links("".join(html), path)
+
+        else:
+            check_links(text, path)
+
     return problems
 
 
