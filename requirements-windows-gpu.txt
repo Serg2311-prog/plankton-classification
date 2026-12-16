@@ -1,0 +1,19 @@
+# Windows, Python 3.12, existing CUDA build of PyTorch.
+# torch and torchvision are already installed from
+# https://download.pytorch.org/whl/cu132
+# Do not install requirements.txt: it pins the CPU wheel torch==2.11.0.
+torch==2.15.0+cu132
+torchvision==0.29.2+cu132
+numpy==2.5.4
+pandas==3.1.2
+scikit-learn==1.10.0
+Pillow==13.0.0
+opencv-python==5.1.0
+matplotlib==3.11.2
+seaborn==0.13.2
+tqdm==4.70.1
+pytest==9.2.0
+PyYAML==6.0.5
+
+# Notebook packages are listed separately in requirements-notebook.txt.
+# They were not installed over this GPU environment during the final revision.

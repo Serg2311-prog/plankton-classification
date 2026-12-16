@@ -1,0 +1,40 @@
+image_size: 224
+max_epochs: 30
+patience: 7
+learning_rate: 0.0003
+weight_decay: 0.0001
+grad_clip: 1.0
+scheduler: reduce_on_plateau
+scheduler_factor: 0.5
+scheduler_patience: 3
+min_lr: 0.000001
+monitor: macro_f1
+n_splits: 5
+confirmation_fold: 4
+dev_folds: [0, 1, 2, 3]
+seed: 42
+stability_seeds: [42, 123, 2026]
+base_preprocessing: P0
+base_augmentation: A1
+base_imbalance: I1
+base_batch_size: 16
+# Hamming <= 2 merges only the closest pairs and does not chain
+# similar Mesodinium cells into one component. Hamming 4--5 did:
+# the largest component grew from 39 to 166 and then 238 images.
+near_duplicate_merge_hamming: 2
+near_duplicate_review_hamming: 6
+focal_gamma: 2.0
+gaussian_sigma: 0.7
+clahe_clip_limit: 2.0
+clahe_tile: 8
+dropout: 0.3
+a1_rotation_deg: 15.0
+a1_brightness: 0.08
+a1_contrast: 0.08
+a2_scale_min: 0.9
+a2_scale_max: 1.1
+a2_brightness: 0.12
+a2_contrast: 0.12
+a2_noise_sigma: 6.0
+a2_translate: 0.05
+flip_probability: 0.5

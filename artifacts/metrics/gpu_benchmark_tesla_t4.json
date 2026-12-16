@@ -1,0 +1,76 @@
+{
+  "device": "Tesla T4",
+  "cuda": "13.0",
+  "amp": true,
+  "epochs_per_profile": 2,
+  "batch_size": 16,
+  "profiles": {
+    "plankton_resnet": {
+      "epoch_seconds": [
+        7.969652172999986,
+        7.225234930999932
+      ],
+      "epoch_seconds_mean": 7.597443551999959,
+      "wall_seconds": 16.07301955600019,
+      "max_memory_mb": 674.962890625,
+      "epochs_measured": 2
+    },
+    "resnet18_scratch": {
+      "epoch_seconds": [
+        7.492620036000062,
+        7.043848694000189
+      ],
+      "epoch_seconds_mean": 7.268234365000126,
+      "wall_seconds": 15.708672403000037,
+      "max_memory_mb": 426.41162109375,
+      "epochs_measured": 2
+    },
+    "resnet18_feature": {
+      "epoch_seconds": [
+        6.196869134000053,
+        6.005656428000066
+      ],
+      "epoch_seconds_mean": 6.1012627810000595,
+      "wall_seconds": 13.201761237000028,
+      "max_memory_mb": 217.73486328125,
+      "epochs_measured": 2
+    },
+    "resnet18_partial": {
+      "epoch_seconds": [
+        6.437048441000115,
+        6.289399312000114
+      ],
+      "epoch_seconds_mean": 6.363223876500115,
+      "wall_seconds": 13.838389567999911,
+      "max_memory_mb": 315.29345703125,
+      "epochs_measured": 2
+    },
+    "resnet18_full": {
+      "epoch_seconds": [
+        6.998852381999996,
+        6.894762348999848
+      ],
+      "epoch_seconds_mean": 6.946807365499922,
+      "wall_seconds": 15.062829700999828,
+      "max_memory_mb": 426.41162109375,
+      "epochs_measured": 2
+    }
+  },
+  "program": {
+    "upper_bound_seconds": 20285.17428383989,
+    "slowest_epoch_seconds": 7.597443551999959,
+    "neural_runs_upper": 89,
+    "max_epochs": 30,
+    "missing_profiles": [],
+    "stage_runs_upper": {
+      "A": 20,
+      "B": 12,
+      "C": 12,
+      "D": 12,
+      "E": 8,
+      "F": 25
+    },
+    "note": "Верхняя граница: самая долгая измеренная эпоха, умноженная на максимум эпох и на верхнее число обучений. Ранняя остановка и повторное использование совпавших конфигураций это время уменьшают. Это не оценка момента остановки."
+  },
+  "weights_loaded": true
+}

@@ -1,0 +1,83 @@
+{
+  "configuration": "E20T3",
+  "seed": 42,
+  "physical_runs": [
+    "E13_fold0_seed42_cv_val_amp",
+    "E13_fold1_seed42_cv_val_amp",
+    "E13_fold2_seed42_cv_val_amp",
+    "E13_fold3_seed42_cv_val_amp"
+  ],
+  "aggregation": "pooled out-of-fold predictions of the four development models; seed 42 reuses E13",
+  "fold_macro_f1_mean": 0.9719147191471915,
+  "fold_macro_f1_std": 0.05617056170561702,
+  "pooled_macro_f1": 0.9774699907663896,
+  "class_outcomes": [
+    {
+      "class_name": "Leegaardiella_ovalis",
+      "support": 8,
+      "correct": 7,
+      "incorrect": 1
+    },
+    {
+      "class_name": "Mesodinium_sp",
+      "support": 541,
+      "correct": 541,
+      "incorrect": 0
+    },
+    {
+      "class_name": "amoeba",
+      "support": 11,
+      "correct": 11,
+      "incorrect": 0
+    }
+  ],
+  "confusion_matrix": [
+    [
+      7,
+      1,
+      0
+    ],
+    [
+      0,
+      541,
+      0
+    ],
+    [
+      0,
+      0,
+      11
+    ]
+  ],
+  "per_class": [
+    {
+      "class_name": "Leegaardiella_ovalis",
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333333333333333,
+      "support": 8
+    },
+    {
+      "class_name": "Mesodinium_sp",
+      "precision": 0.9981549815498155,
+      "recall": 1.0,
+      "f1": 0.9990766389658357,
+      "support": 541
+    },
+    {
+      "class_name": "amoeba",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 11
+    }
+  ],
+  "grouped_bootstrap_macro_f1": {
+    "low": 0.9081639954718476,
+    "median": 0.9774974293534939,
+    "high": 1.0,
+    "n_groups": 69
+  },
+  "significance_test": null,
+  "n_errors": 1,
+  "note": "Интервал — групповой bootstrap по пробам, 1000 выборок, перцентили 2.5 и 97.5. Это описание разброса при повторной выборке групп, не тест превосходства моделей. Fold 4 в эту оценку не входит."
+}

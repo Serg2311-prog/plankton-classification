@@ -1,0 +1,92 @@
+{
+  "experiment_id": "E20T3",
+  "architecture": "resnet18",
+  "pretrained": true,
+  "finetune_strategy": "full",
+  "preprocessing": "P0",
+  "augmentation": "A1",
+  "imbalance_strategy": "I0",
+  "batch_size": 16,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "max_epochs": 30,
+  "patience": 7,
+  "image_size": 224,
+  "grad_clip": 1.0,
+  "scheduler_factor": 0.5,
+  "scheduler_patience": 3,
+  "min_lr": 1e-06,
+  "focal_gamma": 2.0,
+  "protocol_sha256": "45df0eecde11",
+  "split_sha256": "e5fb47c8d0c7",
+  "code_sha256": "86704186af9a",
+  "data_sha256": "6ca83eeb7e74",
+  "stage": "F",
+  "amp": true,
+  "seed": 42,
+  "fold": 3,
+  "eval_split": "cv_val",
+  "prediction_path": "C:\\AI-Server\\projects\\plankton-classification\\artifacts\\predictions\\E13_fold3_seed42_cv_val_amp.csv",
+  "macs": 1813562880,
+  "trainable_parameters_build": 11178051,
+  "precision": "amp",
+  "trainable_parameters": 11178051,
+  "total_parameters": 11178051,
+  "best_epoch": 6,
+  "epochs_ran": 14,
+  "accuracy": 1.0,
+  "balanced_accuracy": 1.0,
+  "macro_precision": 1.0,
+  "macro_recall": 1.0,
+  "macro_f1": 1.0,
+  "weighted_f1": 1.0,
+  "mcc": 1.0,
+  "roc_auc_ovr": 1.0,
+  "training_time_sec": 45.77149709998048,
+  "optimizer_steps": 376,
+  "status": "skipped_duplicate",
+  "per_class": [
+    {
+      "class_name": "Leegaardiella_ovalis",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 2
+    },
+    {
+      "class_name": "Mesodinium_sp",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 135
+    },
+    {
+      "class_name": "amoeba",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 2
+    }
+  ],
+  "confusion_matrix": [
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      135,
+      0
+    ],
+    [
+      0,
+      0,
+      2
+    ]
+  ],
+  "missing_classes": [],
+  "support": 139,
+  "notes": "конфигурация совпадает с E13_fold3_seed42_cv_val_amp; повторное обучение не запускалось",
+  "reused_from": "E13_fold3_seed42_cv_val_amp"
+}

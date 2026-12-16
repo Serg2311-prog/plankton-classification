@@ -1,0 +1,5 @@
+# Packages for opening and executing the final notebook in Jupyter.
+# They were not installed into the existing environment during the final revision.
+nbformat>=5.1
+nbclient>=0.5
+ipykernel>=6.0

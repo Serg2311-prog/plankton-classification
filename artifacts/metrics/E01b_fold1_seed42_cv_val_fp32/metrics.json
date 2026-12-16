@@ -1,0 +1,84 @@
+{
+  "experiment_id": "E01b",
+  "architecture": "logreg_covariates",
+  "pretrained": false,
+  "finetune_strategy": "none",
+  "preprocessing": "none",
+  "augmentation": "A0",
+  "imbalance_strategy": "class_weight_balanced",
+  "batch_size": null,
+  "learning_rate": null,
+  "weight_decay": null,
+  "max_epochs": 0,
+  "patience": 0,
+  "image_size": null,
+  "focal_gamma": 2.0,
+  "protocol_sha256": "45df0eecde11",
+  "split_sha256": "e5fb47c8d0c7",
+  "code_sha256": "7243ff1b44d9",
+  "data_sha256": "6ca83eeb7e74",
+  "stage": "A",
+  "amp": false,
+  "seed": 42,
+  "fold": 1,
+  "eval_split": "cv_val",
+  "accuracy": 0.9071428571428571,
+  "balanced_accuracy": 0.6397058823529411,
+  "macro_precision": 0.42857142857142855,
+  "macro_recall": 0.6397058823529411,
+  "macro_f1": 0.46743295019157083,
+  "weighted_f1": 0.9368363437328954,
+  "mcc": 0.36454391352832755,
+  "roc_auc_ovr": 0.7095144217107133,
+  "training_time_sec": 0.04093109199993705,
+  "optimizer_steps": 0,
+  "best_epoch": null,
+  "epochs_ran": 0,
+  "status": "completed",
+  "per_class": [
+    {
+      "class_name": "Leegaardiella_ovalis",
+      "precision": 0.2857142857142857,
+      "recall": 1.0,
+      "f1": 0.4444444444444444,
+      "support": 2
+    },
+    {
+      "class_name": "Mesodinium_sp",
+      "precision": 1.0,
+      "recall": 0.9191176470588235,
+      "f1": 0.9578544061302682,
+      "support": 136
+    },
+    {
+      "class_name": "amoeba",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2
+    }
+  ],
+  "confusion_matrix": [
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      3,
+      125,
+      8
+    ],
+    [
+      2,
+      0,
+      0
+    ]
+  ],
+  "missing_classes": [],
+  "support": 140,
+  "reused_from": null,
+  "notes": "Логистическая регрессия по ширине, высоте, соотношению сторон, средней яркости и СКО. Стандартизация только по train. class_weight='balanced'.",
+  "trainable_parameters": 18,
+  "total_parameters": 18
+}

@@ -1,0 +1,2 @@
+image_id,y_true,y_pred,proba_Leegaardiella_ovalis,proba_Mesodinium_sp,proba_amoeba,fold,physical_run,relative_path,group_id,class_name,true_name,pred_name
+IFCB1_2006_280_015132_02191,0,1,0.16809665,0.60595155,0.22595182,2,E13_fold2_seed42_cv_val_amp,Leegaardiella_ovalis/IFCB1_2006_280_015132_02191.png,IFCB1_2006_280_015132,Leegaardiella_ovalis,Leegaardiella_ovalis,Mesodinium_sp

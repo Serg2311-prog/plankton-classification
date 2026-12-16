@@ -1,0 +1,85 @@
+{
+  "archive": "C:\\AI-Server\\projects\\plankton-classification\\plankton_stage_A.zip",
+  "extracted": [
+    "artifacts/checkpoints/E05_fold0_seed42_cv_val_amp/best.pt",
+    "artifacts/checkpoints/E05_fold1_seed42_cv_val_amp/best.pt",
+    "artifacts/checkpoints/E05_fold2_seed42_cv_val_amp/best.pt",
+    "artifacts/checkpoints/E05_fold3_seed42_cv_val_amp/best.pt"
+  ],
+  "skipped_duplicates": [
+    "artifacts/checkpoints/E23_fold2_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/E04_fold2_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/benchmark_resnet18_scratch/last.pt",
+    "artifacts/checkpoints/E04_fold1_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/benchmark_resnet18_feature/last.pt",
+    "artifacts/checkpoints/E23_fold3_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/E03_fold3_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/diagnostic_amp/last.pt",
+    "artifacts/checkpoints/E02_fold3_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/benchmark_resnet18_full/last.pt",
+    "artifacts/checkpoints/E05_fold3_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/E03_fold0_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/E02_fold0_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/E04_fold0_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/diagnostic_fp32/last.pt",
+    "artifacts/checkpoints/E02_fold1_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/E04_fold3_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/E05_fold1_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/E03_fold1_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/E05_fold2_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/E03_fold2_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/E23_fold0_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/E23_fold1_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/E05_fold0_seed42_cv_val_amp/last.pt",
+    "artifacts/checkpoints/benchmark_plankton_resnet/last.pt",
+    "artifacts/checkpoints/benchmark_resnet18_partial/last.pt",
+    "artifacts/checkpoints/E02_fold2_seed42_cv_val_amp/last.pt"
+  ],
+  "checks": [
+    {
+      "run": "E05_fold0_seed42_cv_val_amp",
+      "ok": true,
+      "experiment_id": "E05",
+      "fold": 0,
+      "epoch": 3,
+      "metrics_best_epoch": 3,
+      "best_metric": 1.0,
+      "metrics_macro_f1": 1.0,
+      "parameters": 13546967
+    },
+    {
+      "run": "E05_fold1_seed42_cv_val_amp",
+      "ok": true,
+      "experiment_id": "E05",
+      "fold": 1,
+      "epoch": 9,
+      "metrics_best_epoch": 9,
+      "best_metric": 0.9321033210332104,
+      "metrics_macro_f1": 0.9321033210332104,
+      "parameters": 13546967
+    },
+    {
+      "run": "E05_fold2_seed42_cv_val_amp",
+      "ok": true,
+      "experiment_id": "E05",
+      "fold": 2,
+      "epoch": 1,
+      "metrics_best_epoch": 1,
+      "best_metric": 0.887658876588766,
+      "metrics_macro_f1": 0.887658876588766,
+      "parameters": 13546967
+    },
+    {
+      "run": "E05_fold3_seed42_cv_val_amp",
+      "ok": true,
+      "experiment_id": "E05",
+      "fold": 3,
+      "epoch": 2,
+      "metrics_best_epoch": 2,
+      "best_metric": 1.0,
+      "metrics_macro_f1": 1.0,
+      "parameters": 13546967
+    }
+  ],
+  "ok": true
+}

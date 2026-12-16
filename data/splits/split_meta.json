@@ -1,0 +1,58 @@
+{
+  "n_splits": 5,
+  "class_counts": {
+    "Leegaardiella_ovalis": 10,
+    "amoeba": 14,
+    "Mesodinium_sp": 676
+  },
+  "imbalance_ratio": 67.6,
+  "fold_class_counts": [
+    {
+      "Leegaardiella_ovalis": 2,
+      "amoeba": 4,
+      "Mesodinium_sp": 135
+    },
+    {
+      "Leegaardiella_ovalis": 2,
+      "amoeba": 2,
+      "Mesodinium_sp": 136
+    },
+    {
+      "Leegaardiella_ovalis": 2,
+      "amoeba": 3,
+      "Mesodinium_sp": 135
+    },
+    {
+      "Leegaardiella_ovalis": 2,
+      "amoeba": 2,
+      "Mesodinium_sp": 135
+    },
+    {
+      "Leegaardiella_ovalis": 2,
+      "amoeba": 3,
+      "Mesodinium_sp": 135
+    }
+  ],
+  "fold_sizes": [
+    141,
+    140,
+    140,
+    139,
+    140
+  ],
+  "n_groups": 85,
+  "merge_hamming": 2,
+  "review_hamming": 6,
+  "n_conflict_rows": 109,
+  "manifest_rows": 700,
+  "confirmation_fold": 4,
+  "dev_folds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "group_definition": "IFCB sample id (instrument_year_day_time). Exact pixel duplicates and perceptual pairs with dHash Hamming distance <= 2 are merged into one group before the split.",
+  "why_not_image_level_split": "Каждый файл содержит идентификатор пробы IFCB. ROI одной пробы разделяют условия съёмки, поэтому проба не должна попадать в разные выборки.",
+  "why_not_single_holdout_only": "В миноритарных классах 10 и 14 изображений, и все они лежат в смешанных пробах. Отдельный test из 15% оставил бы 1–2 объекта класса. Сравнение конфигураций выполняется по 4 development folds; fold подтверждения не участвует в выборе."
+}

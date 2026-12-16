@@ -1,0 +1,92 @@
+{
+  "experiment_id": "E20S",
+  "architecture": "plankton_resnet",
+  "pretrained": false,
+  "finetune_strategy": "scratch",
+  "preprocessing": "P0",
+  "augmentation": "A1",
+  "imbalance_strategy": "I0",
+  "batch_size": 16,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "max_epochs": 30,
+  "patience": 7,
+  "image_size": 224,
+  "grad_clip": 1.0,
+  "scheduler_factor": 0.5,
+  "scheduler_patience": 3,
+  "min_lr": 1e-06,
+  "focal_gamma": 2.0,
+  "protocol_sha256": "45df0eecde11",
+  "split_sha256": "e5fb47c8d0c7",
+  "code_sha256": "86704186af9a",
+  "data_sha256": "6ca83eeb7e74",
+  "stage": "F",
+  "amp": true,
+  "seed": 42,
+  "fold": 1,
+  "eval_split": "cv_val",
+  "prediction_path": "C:\\AI-Server\\projects\\plankton-classification\\artifacts\\predictions\\E20S_fold1_seed42_cv_val_amp.csv",
+  "macs": 1706386176,
+  "trainable_parameters_build": 2795811,
+  "precision": "amp",
+  "trainable_parameters": 2795811,
+  "total_parameters": 2795811,
+  "best_epoch": 0,
+  "epochs_ran": 8,
+  "accuracy": 0.9714285714285714,
+  "balanced_accuracy": 0.3333333333333333,
+  "macro_precision": 0.3238095238095238,
+  "macro_recall": 0.3333333333333333,
+  "macro_f1": 0.3285024154589372,
+  "weighted_f1": 0.9573498964803312,
+  "mcc": 0.0,
+  "roc_auc_ovr": 0.38422669792554703,
+  "training_time_sec": 30.171238999988418,
+  "optimizer_steps": 214,
+  "status": "completed",
+  "per_class": [
+    {
+      "class_name": "Leegaardiella_ovalis",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2
+    },
+    {
+      "class_name": "Mesodinium_sp",
+      "precision": 0.9714285714285714,
+      "recall": 1.0,
+      "f1": 0.9855072463768116,
+      "support": 136
+    },
+    {
+      "class_name": "amoeba",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2
+    }
+  ],
+  "confusion_matrix": [
+    [
+      0,
+      2,
+      0
+    ],
+    [
+      0,
+      136,
+      0
+    ],
+    [
+      0,
+      2,
+      0
+    ]
+  ],
+  "missing_classes": [],
+  "support": 140,
+  "notes": "",
+  "reused_from": null
+}

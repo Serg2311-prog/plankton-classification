@@ -1,0 +1,68 @@
+{
+  "diagnostic_id": "DIAG_PNET_FP32",
+  "included_in_model_comparison": false,
+  "architecture": "plankton_resnet",
+  "strategy": "scratch",
+  "pretrained": false,
+  "amp": false,
+  "fold_protocol": "train images of development fold 0 only; folds 0 and 4 excluded",
+  "n_images": 18,
+  "class_counts": {
+    "Leegaardiella_ovalis": 6,
+    "Mesodinium_sp": 6,
+    "amoeba": 6
+  },
+  "image_ids": [
+    "IFCB1_2006_272_003012_00455",
+    "IFCB1_2006_280_015132_02191",
+    "IFCB1_2006_280_021317_04354",
+    "IFCB1_2006_361_000315_01816",
+    "IFCB1_2006_361_004644_00235",
+    "IFCB1_2006_361_031856_01402",
+    "IFCB1_2006_158_004408_01128",
+    "IFCB1_2006_171_030733_04222",
+    "IFCB1_2006_198_221339_00608",
+    "IFCB1_2006_198_223522_00901",
+    "IFCB1_2006_198_223522_01475",
+    "IFCB1_2006_198_225705_00648",
+    "IFCB1_2006_270_172914_00647",
+    "IFCB1_2006_280_002433_00835",
+    "IFCB1_2006_280_004304_00191",
+    "IFCB1_2006_280_004620_01536",
+    "IFCB1_2006_280_004620_01837",
+    "IFCB1_2006_295_000750_00509"
+  ],
+  "parameters": {
+    "total": 2795811,
+    "trainable": 2795811,
+    "trainable_fraction": 1.0
+  },
+  "epochs_ran": 40,
+  "seconds": 6.457396400015568,
+  "final_train_macro_f1": 0.6638655462184874,
+  "final_predictions": {
+    "0": 11,
+    "1": 6,
+    "2": 1
+  },
+  "logit_mean_by_true_class": {
+    "Leegaardiella_ovalis": [
+      1.8061765432357788,
+      -1.274715542793274,
+      0.8356229662895203
+    ],
+    "Mesodinium_sp": [
+      -0.953261137008667,
+      1.0845167636871338,
+      0.43225380778312683
+    ],
+    "amoeba": [
+      1.2399824857711792,
+      -0.9521527886390686,
+      0.9876818060874939
+    ]
+  },
+  "best_train_macro_f1": 0.8222222222222223,
+  "loss_first": 1.8817787965138753,
+  "loss_last": 0.6109897692998251
+}

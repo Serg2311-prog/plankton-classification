@@ -1,0 +1,18 @@
+# Versions verified in the local development environment (CPU, Python 3.13).
+# Do not install this file over a Kaggle GPU image: that image already provides
+# a CUDA build of PyTorch. Installing the CPU wheel would remove GPU support.
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.3.3
+pandas==2.3.3
+scikit-learn==1.7.2
+Pillow==11.3.0
+opencv-python==5.1.0
+matplotlib==3.10.7
+seaborn==0.13.2
+tqdm==4.67.3
+pytest==9.0.3
+PyYAML==6.0.3
+
+# Notebook packages are listed separately in requirements-notebook.txt.
+# They were not installed over this CPU pin file during the final revision.

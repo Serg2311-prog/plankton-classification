@@ -1,0 +1,37 @@
+# Sequential design. Later blocks clone the best neural configuration
+# from the previous block and change one factor. Confirmation fold 4
+# is excluded until E22.
+
+baselines:
+  - {id: E01, kind: dummy}
+  - {id: E01b, kind: logreg}
+
+block_a:
+  - {id: E02, architecture: plankton_resnet, pretrained: false, finetune_strategy: scratch}
+  - {id: E23, architecture: resnet18, pretrained: false, finetune_strategy: scratch}
+  - {id: E03, architecture: resnet18, pretrained: true, finetune_strategy: feature_extraction}
+  - {id: E04, architecture: resnet18, pretrained: true, finetune_strategy: partial}
+  - {id: E05, architecture: resnet18, pretrained: true, finetune_strategy: full}
+
+block_b:
+  ids: {P0: E06, P1: E07, P2: E08, P3: E09}
+  values: [P0, P1, P2]
+
+block_c:
+  ids: {A0: E10, A1: E11, A2: E12}
+  values: [A0, A1, A2]
+
+block_d:
+  ids: {I0: E13, I1: E14, I2: E15, I3: E16}
+  values: [I0, I1, I2, I3]
+
+block_e:
+  ids: {"8": E17, "16": E18, "32": E19}
+  values: [8, 16, 32]
+
+block_f:
+  - {id: E20S, architecture: plankton_resnet, pretrained: false, finetune_strategy: scratch}
+  - {id: E20R, architecture: resnet18, pretrained: false, finetune_strategy: scratch}
+  - {id: E20T1, architecture: resnet18, pretrained: true, finetune_strategy: feature_extraction}
+  - {id: E20T2, architecture: resnet18, pretrained: true, finetune_strategy: partial}
+  - {id: E20T3, architecture: resnet18, pretrained: true, finetune_strategy: full}

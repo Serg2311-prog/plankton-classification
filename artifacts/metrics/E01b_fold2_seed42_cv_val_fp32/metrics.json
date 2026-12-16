@@ -1,0 +1,84 @@
+{
+  "experiment_id": "E01b",
+  "architecture": "logreg_covariates",
+  "pretrained": false,
+  "finetune_strategy": "none",
+  "preprocessing": "none",
+  "augmentation": "A0",
+  "imbalance_strategy": "class_weight_balanced",
+  "batch_size": null,
+  "learning_rate": null,
+  "weight_decay": null,
+  "max_epochs": 0,
+  "patience": 0,
+  "image_size": null,
+  "focal_gamma": 2.0,
+  "protocol_sha256": "45df0eecde11",
+  "split_sha256": "e5fb47c8d0c7",
+  "code_sha256": "7243ff1b44d9",
+  "data_sha256": "6ca83eeb7e74",
+  "stage": "A",
+  "amp": false,
+  "seed": 42,
+  "fold": 2,
+  "eval_split": "cv_val",
+  "accuracy": 0.9285714285714286,
+  "balanced_accuracy": 0.5938271604938271,
+  "macro_precision": 0.4869352869352869,
+  "macro_recall": 0.5938271604938271,
+  "macro_f1": 0.5220125786163522,
+  "weighted_f1": 0.9415363881401617,
+  "mcc": 0.3284226388029127,
+  "roc_auc_ovr": 0.9424014716080727,
+  "training_time_sec": 0.03858435600000121,
+  "optimizer_steps": 0,
+  "best_epoch": null,
+  "epochs_ran": 0,
+  "status": "completed",
+  "per_class": [
+    {
+      "class_name": "Leegaardiella_ovalis",
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4,
+      "support": 2
+    },
+    {
+      "class_name": "Mesodinium_sp",
+      "precision": 0.9846153846153847,
+      "recall": 0.9481481481481482,
+      "f1": 0.9660377358490566,
+      "support": 135
+    },
+    {
+      "class_name": "amoeba",
+      "precision": 0.14285714285714285,
+      "recall": 0.3333333333333333,
+      "f1": 0.2,
+      "support": 3
+    }
+  ],
+  "confusion_matrix": [
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      2,
+      128,
+      5
+    ],
+    [
+      0,
+      2,
+      1
+    ]
+  ],
+  "missing_classes": [],
+  "support": 140,
+  "reused_from": null,
+  "notes": "Логистическая регрессия по ширине, высоте, соотношению сторон, средней яркости и СКО. Стандартизация только по train. class_weight='balanced'.",
+  "trainable_parameters": 18,
+  "total_parameters": 18
+}

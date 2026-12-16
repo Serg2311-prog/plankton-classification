@@ -1,0 +1,16 @@
+{
+  "diagnostic_id": "DIAG_PNET_LR3E3",
+  "included_in_model_comparison": false,
+  "note": "dropout 0, lr 3e-3, weight decay 0, FP32, same images as the protocol-rate diagnostic",
+  "parameters": {
+    "total": 2795811,
+    "trainable": 2795811,
+    "trainable_fraction": 1.0
+  },
+  "seconds": 4.975405000033788,
+  "epochs_ran": 40,
+  "best_train_macro_f1": 0.5,
+  "final_train_macro_f1": 0.16666666666666666,
+  "loss_first": 2.5929057200749717,
+  "loss_last": 1.3059961795806885
+}

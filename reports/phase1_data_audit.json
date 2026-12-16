@@ -1,0 +1,127 @@
+{
+  "manifest_rows": 700,
+  "assignment_rows": 700,
+  "png_files_checked": 700,
+  "missing_files": [],
+  "unreadable": [],
+  "modes": {
+    "L": 700
+  },
+  "bit_depths": {
+    "8": 700
+  },
+  "pixel_hash_mismatches": [],
+  "size_mismatches": [],
+  "folder_label_mismatches": [],
+  "assignment_manifest_class_conflicts": 0,
+  "assignment_manifest_label_conflicts": 0,
+  "blank_images": 0,
+  "exact_pixel_duplicate_groups": 0,
+  "class_counts": {
+    "Mesodinium_sp": 676,
+    "amoeba": 14,
+    "Leegaardiella_ovalis": 10
+  },
+  "imbalance_ratio": 67.6,
+  "width": {
+    "min": 130,
+    "max": 313,
+    "median": 171.0
+  },
+  "height": {
+    "min": 43,
+    "max": 162,
+    "median": 95.0
+  },
+  "sample_ids": 87,
+  "groups": 85,
+  "groups_in_more_than_one_fold": 0,
+  "max_images_in_sample": 39,
+  "fold_sizes": {
+    "0": 141,
+    "1": 140,
+    "2": 140,
+    "3": 139,
+    "4": 140
+  },
+  "fold_class_counts": {
+    "Leegaardiella_ovalis": {
+      "0": 2,
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2
+    },
+    "Mesodinium_sp": {
+      "0": 135,
+      "1": 136,
+      "2": 135,
+      "3": 135,
+      "4": 135
+    },
+    "amoeba": {
+      "0": 4,
+      "1": 2,
+      "2": 3,
+      "3": 2,
+      "4": 3
+    }
+  },
+  "near_pairs": 109,
+  "near_merged": 2,
+  "near_cross_class": 3,
+  "cross_class_merged": 0,
+  "split_intersections": {
+    "0": {
+      "train": 419,
+      "val": 141,
+      "train_val_intersection": 0,
+      "train_confirmation_intersection": 0,
+      "val_confirmation_intersection": 0,
+      "train_folds": [
+        1,
+        2,
+        3
+      ]
+    },
+    "1": {
+      "train": 420,
+      "val": 140,
+      "train_val_intersection": 0,
+      "train_confirmation_intersection": 0,
+      "val_confirmation_intersection": 0,
+      "train_folds": [
+        0,
+        2,
+        3
+      ]
+    },
+    "2": {
+      "train": 420,
+      "val": 140,
+      "train_val_intersection": 0,
+      "train_confirmation_intersection": 0,
+      "val_confirmation_intersection": 0,
+      "train_folds": [
+        0,
+        1,
+        3
+      ]
+    },
+    "3": {
+      "train": 421,
+      "val": 139,
+      "train_val_intersection": 0,
+      "train_confirmation_intersection": 0,
+      "val_confirmation_intersection": 0,
+      "train_folds": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "validation_transform_is_deterministic": true,
+  "validation_ignores_requested_augmentation": true,
+  "train_augmentation_changes_tensor": true
+}

@@ -1,0 +1,41 @@
+{
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "batch_shape": [
+    16,
+    3,
+    224,
+    224
+  ],
+  "num_workers": 0,
+  "amp_loss_finite": true,
+  "amp_grads_finite": false,
+  "amp_loss": 1.549896240234375,
+  "gradscaler_scale": 32768.0,
+  "image_ids": 16,
+  "checkpoint_roundtrip": true,
+  "split_sha256": "e5fb47c8d0c7",
+  "split_sha_matches_stage_a": true,
+  "code_sha256": "dc903fbfcd05",
+  "code_sha_matches_stage_a": false,
+  "data_sha256": "6ca83eeb7e74",
+  "data_sha_matches_stage_a": true,
+  "protocol_sha_matches_stage_a": true,
+  "training_modules_match_pin": true,
+  "selected": "E05",
+  "e06_reuses": "E05",
+  "group_split_intact": true,
+  "confirmation_fold_excluded": true,
+  "fold_sizes": [
+    141,
+    140,
+    140,
+    139,
+    140
+  ],
+  "stage_a_completed_runs": 28,
+  "stage_b_existing_rows": 0,
+  "seed": 42,
+  "ok": false
+}

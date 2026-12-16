@@ -1,0 +1,76 @@
+{
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "cuda": "13.2",
+  "amp": true,
+  "epochs_per_profile": 2,
+  "batch_size": 16,
+  "profiles": {
+    "plankton_resnet": {
+      "epoch_seconds": [
+        4.159168699989095,
+        3.3529007000033744
+      ],
+      "epoch_seconds_mean": 3.756034699996235,
+      "wall_seconds": 8.026140300004045,
+      "max_memory_mb": 648.5087890625,
+      "epochs_measured": 2
+    },
+    "resnet18_scratch": {
+      "epoch_seconds": [
+        3.3251268999883905,
+        3.3114223000011407
+      ],
+      "epoch_seconds_mean": 3.3182745999947656,
+      "wall_seconds": 7.318452300009085,
+      "max_memory_mb": 391.29833984375,
+      "epochs_measured": 2
+    },
+    "resnet18_feature": {
+      "epoch_seconds": [
+        2.762106699985452,
+        2.697784899995895
+      ],
+      "epoch_seconds_mean": 2.7299457999906735,
+      "wall_seconds": 5.946248399995966,
+      "max_memory_mb": 171.29931640625,
+      "epochs_measured": 2
+    },
+    "resnet18_partial": {
+      "epoch_seconds": [
+        2.9616302000067662,
+        2.8710169999976642
+      ],
+      "epoch_seconds_mean": 2.9163236000022152,
+      "wall_seconds": 6.445854299992789,
+      "max_memory_mb": 268.85791015625,
+      "epochs_measured": 2
+    },
+    "resnet18_full": {
+      "epoch_seconds": [
+        3.3061510999978054,
+        3.2396080000035
+      ],
+      "epoch_seconds_mean": 3.2728795500006527,
+      "wall_seconds": 7.186962100007804,
+      "max_memory_mb": 391.29833984375,
+      "epochs_measured": 2
+    }
+  },
+  "program": {
+    "upper_bound_seconds": 10028.612648989947,
+    "slowest_epoch_seconds": 3.756034699996235,
+    "neural_runs_upper": 89,
+    "max_epochs": 30,
+    "missing_profiles": [],
+    "stage_runs_upper": {
+      "A": 20,
+      "B": 12,
+      "C": 12,
+      "D": 12,
+      "E": 8,
+      "F": 25
+    },
+    "note": "Верхняя граница: самая долгая измеренная эпоха, умноженная на максимум эпох и на верхнее число обучений. Ранняя остановка и повторное использование совпавших конфигураций это время уменьшают. Это не оценка момента остановки."
+  },
+  "weights_loaded": true
+}

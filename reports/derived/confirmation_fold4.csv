@@ -1,0 +1,4 @@
+experiment_id,seed,status,macro_f1,balanced_accuracy,accuracy,support,epochs_ran,best_epoch
+E01,42.0,completed,0.32727272727272727,0.3333333333333333,0.9642857142857143,140.0,0.0,
+E01b,42.0,completed,0.5567845757959827,0.7049382716049383,0.9357142857142857,140.0,0.0,
+E20T3,42.0,completed,1.0,1.0,1.0,140.0,19.0,11.0
